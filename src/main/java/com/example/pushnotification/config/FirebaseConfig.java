@@ -17,7 +17,7 @@ public class FirebaseConfig {
     @PostConstruct
     public void init() throws IOException {
         InputStream serviceAccount =
-                new ClassPathResource("serviceAccountKey.json").getInputStream();
+                new ClassPathResource("YOUR_FIREBASE_PRIVATE_KEY").getInputStream();
 
         FirebaseOptions options = FirebaseOptions.builder()
                 .setCredentials(GoogleCredentials.fromStream(serviceAccount))
